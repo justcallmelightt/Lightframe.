@@ -1,1 +1,0 @@
-{"name":"lightframe-brief","private":true,"version":"0.1.0","type":"module","scripts":{"start":"node server.js","preview":"node server.js --export-preview","check":"node --check server.js && node --check public/app.js"}}
